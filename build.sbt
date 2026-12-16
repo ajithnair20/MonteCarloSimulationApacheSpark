@@ -1,4 +1,4 @@
-name := "AjithJayaraman_Nair_hw3"
+name := "monte_carlo_sim"
 
 version := "1.0"
 

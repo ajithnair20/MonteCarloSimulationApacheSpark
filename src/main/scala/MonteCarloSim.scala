@@ -7,7 +7,7 @@ import org.apache.spark.sql.expressions.Window
 import org.apache.spark.sql.functions._
 import org.slf4j.{Logger, LoggerFactory}
 import scala.collection.mutable.ListBuffer
-//spark-submit --class Main --master yarn --deploy-mode client ./ajithjayaraman_nair_hw3_2.12-1.0.jar
+//spark-submit --class Main --master yarn --deploy-mode client ./monte_carlo_sim_2.12-1.0.jar
 
 object MonteCarloSim {
 
